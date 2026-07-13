@@ -1,0 +1,5 @@
+[
+  { "agent": "support_bot", "tool": "send_message", "effect": "allow" },
+  { "agent": "research_bot", "tool": "send_message", "effect": "deny" },
+  { "agent": "support_bot", "tool": "run_query", "effect": "deny" }
+]

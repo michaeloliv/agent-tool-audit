@@ -1,0 +1,9 @@
+[
+  "web_search",
+  "read_file",
+  "write_file",
+  "send_message",
+  "delete_file",
+  "run_query",
+  "create_task"
+]
